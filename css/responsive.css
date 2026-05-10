@@ -1,0 +1,539 @@
+@media (max-width: 1200px) {
+  .header-area {
+    padding: 18px 25px;
+  }
+
+  .navbar-wrapper {
+    padding: 20px 25px;
+    border-radius: 20px;
+    gap: 25px;
+  }
+
+  .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .logo-image img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .logo-content h2 {
+    font-size: 24px;
+  }
+
+  .logo-content p {
+    font-size: 15px;
+  }
+
+  .menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .menu a {
+    font-size: 16px;
+  }
+
+  /* Rejuvenate */
+  .rejuvenate-content {
+    padding: 60px 5%;
+  }
+  .diabetes-text {
+    font-size: 90px;
+  }
+
+  /* About */
+  .about-img img {
+    height: 400px;
+  }
+  .about-title {
+    font-size: 20px;
+  }
+
+  /* Offer */
+  .offer-bg-text {
+    font-size: 110px;
+  }
+
+  /* Gallery */
+  .gallery-bg-text {
+    font-size: 80px;
+  }
+
+  /* Workshop */
+  .huge-line {
+    font-size: 110px;
+  }
+
+  /* About Intro */
+  .about-intro-title {
+    font-size: 36px;
+  }
+}
+@media (max-width: 992px) {
+  .header-area {
+    padding: 15px 20px;
+  }
+
+  .navbar-wrapper {
+    padding: 18px 20px;
+    border-radius: 18px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo-image img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .logo-content h2 {
+    font-size: 20px;
+  }
+
+  .logo-content p {
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  .hamburger {
+    width: 30px;
+    height: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+  }
+
+  .hamburger span {
+    width: 100%;
+    height: 3px;
+    background: #001a57;
+    border-radius: 5px;
+    transition: 0.4s;
+  }
+
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(8px, -8px);
+  }
+
+  .menu {
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 18px;
+
+    transition: 0.5s ease;
+  }
+
+  .menu.active {
+    max-height: 500px;
+    margin-top: 15px;
+  }
+
+  .menu a {
+    font-size: 15px;
+  }
+
+  /* Rejuvenate */
+  .rejuvenate-content {
+    padding: 50px 30px;
+  }
+  .rejuvenate-title {
+    font-size: 28px;
+  }
+  .rejuvenate-desc {
+    max-width: 90%;
+  }
+  .diabetes-text {
+    font-size: 70px;
+  }
+  .rejuvenate-img img {
+    height: 500px;
+  }
+
+  /* About */
+  .about-img img {
+    height: 350px;
+  }
+  .about-title {
+    font-size: 18px;
+  }
+  .about-content {
+    padding: 30px 0;
+  }
+
+  /* Offer */
+  .offer-bg-text {
+    font-size: 80px;
+    top: 20px;
+  }
+  .offer-container {
+    padding-top: 80px;
+  }
+
+  /* Gallery */
+  .gallery-bg-text {
+    font-size: 60px;
+  }
+  .gallery-item {
+    width: 250px;
+    height: 180px;
+  }
+
+  /* Workshop */
+  .huge-line {
+    font-size: 80px;
+  }
+
+  /* About Intro */
+  .about-intro-title {
+    font-size: 32px;
+  }
+  .about-intro-img {
+    height: 450px;
+  }
+}
+@media (max-width: 768px) {
+  .header-area {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+
+    background: #ffffff;
+  }
+
+  .navbar-wrapper {
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .logo-section {
+    gap: 12px;
+  }
+
+  .logo-image img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .logo-content h2 {
+    font-size: 18px;
+  }
+
+  .logo-content p {
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(8px, -8px);
+  }
+
+  .menu {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    margin-top: 10px;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .menu a {
+    font-size: 16px;
+  }
+
+  /* Rejuvenate */
+  .rejuvenate-content {
+    padding: 40px 20px;
+    align-items: center;
+    text-align: center;
+  }
+  .rejuvenate-desc {
+    max-width: 100%;
+  }
+  .diabetes-text {
+    font-size: 55px;
+  }
+  .rejuvenate-img img {
+    height: 400px;
+  }
+
+  /* About */
+  .about-section {
+    padding: 60px 0;
+  }
+  .about-img img {
+    height: 300px;
+  }
+  .about-content {
+    padding: 30px 20px;
+  }
+  .about-title {
+    font-size: 17px;
+  }
+  .scroll-top {
+    right: 20px;
+  }
+
+  /* Offer */
+  .offer-bg-text {
+    font-size: 60px;
+    top: 25px;
+  }
+  .offer-container {
+    padding-top: 60px;
+  }
+  .offer-sidebar {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  /* Metabolism */
+  .metabolism-card {
+    text-align: center;
+  }
+  .metabolism-main-title {
+    font-size: 22px;
+  }
+
+  /* Gallery */
+  .gallery-bg-text {
+    font-size: 45px;
+  }
+  .gallery-wrapper {
+    padding: 0 30px;
+  }
+  .gallery-item {
+    width: 200px;
+    height: 150px;
+  }
+
+  /* Workshop */
+  .huge-line {
+    font-size: 55px;
+    letter-spacing: -1px;
+  }
+  .workshop-huge-text {
+    text-align: left !important;
+    margin-top: 20px;
+  }
+
+  /* About Intro */
+  .about-intro-title {
+    font-size: 28px;
+  }
+  .about-intro-img {
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-area {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+
+    background: #ffffff;
+  }
+
+  .navbar-wrapper {
+    padding: 15px;
+    border-radius: 15px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .logo-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo-image img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .logo-content h2 {
+    font-size: 16px;
+  }
+
+  .logo-content p {
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .hamburger {
+    width: 30px;
+    height: 25px;
+    display: flex;
+  }
+
+  .hamburger span {
+    height: 3px;
+  }
+
+  .menu {
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 15px;
+
+    transition: 0.5s ease;
+  }
+
+  .menu.active {
+    max-height: 500px;
+    margin-top: 15px;
+  }
+
+  .menu a {
+    font-size: 14px;
+  }
+
+  /* Rejuvenate */
+  .rejuvenate-content {
+    padding: 30px 15px;
+  }
+  .rejuvenate-title {
+    font-size: 24px;
+  }
+  .diabetes-text {
+    font-size: 40px;
+  }
+  .rejuvenate-img img {
+    height: 300px;
+  }
+
+  /* About */
+  .about-section {
+    padding: 40px 0;
+  }
+  .about-img img {
+    height: 250px;
+  }
+  .about-content {
+    padding: 20px 15px;
+  }
+  .about-title-box {
+    padding-left: 15px;
+  }
+  .about-title {
+    font-size: 16px;
+  }
+  .btn-more {
+    padding: 8px 20px;
+    font-size: 13px;
+  }
+  .scroll-top {
+    bottom: 10px;
+    right: 10px;
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+  }
+
+  /* Offer */
+  .offer-section {
+    padding: 40px 0;
+  }
+  .offer-bg-text {
+    font-size: 40px;
+    top: 20px;
+  }
+  .offer-container {
+    padding-top: 40px;
+  }
+  .offer-sidebar-title {
+    font-size: 14px;
+  }
+
+  /* Metabolism */
+  .metabolism-main-title {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  /* Gallery */
+  .gallery-bg-text {
+    font-size: 30px;
+  }
+  .gallery-arrow {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+  }
+  .left-arrow {
+    left: 5px;
+  }
+  .right-arrow {
+    right: 5px;
+  }
+
+  /* Workshop */
+  .huge-line {
+    font-size: 40px;
+  }
+
+  /* About Intro */
+  .about-intro-title {
+    font-size: 24px;
+  }
+  .info-box-border {
+    padding-left: 10px;
+    margin-bottom: 20px;
+  }
+  .about-intro-img {
+    height: 300px;
+  }
+}

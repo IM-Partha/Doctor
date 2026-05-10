@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Book Appointment - drdibakarbiswas</title>
+    <!-- Styel -->
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <!-- Styel -->
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Font Awesome -->
+    <!-- Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Nav start -->
+    <header class="header-area">
+
+        <div class="navbar-wrapper">
+
+            <div class="logo-section">
+
+                <div class="logo-image">
+                    <img src="./images/logo.png" alt="logo">
+                </div>
+
+                <div class="logo-content">
+                    <h2>drdibakarbiswas.com</h2>
+                    <p>The Biswas Sugar & Thyroid Clinic</p>
+                </div>
+
+            </div>
+
+            <div class="hamburger" id="hamburger">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+            <nav class="menu">
+                <a href="index.htm">Home</a>
+                <a href="about.htm">About Us</a>
+                <a href="contact.htm">Contact Us</a>
+                <a href="patient-database.htm">Patient Database</a>
+                <a href="book-appointment.htm" class="btn-book-nav"><i class="fa-solid fa-calendar-check"></i> Book Appointment</a>
+            </nav>
+
+        </div>
+
+    </header>
+    <!-- Nav end -->
+
+    <!-- Appointment Section -->
+    <section class="appointment-section pt-5 pb-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-md-10 col-sm-12" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="appointment-card">
+                        <h2 class="appointment-title text-center mb-4 font-weight-bold">Book Your Appointment</h2>
+                        <form action="#" method="POST" class="appointment-form">
+                        <div class="row">
+                            <div class="col-12 mb-3">
+                                <label class="form-label text-uppercase fw-bold small">NAME</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label class="form-label text-uppercase fw-bold small">Dropdown</label>
+                                <select class="form-select" required>
+                                    <option value="male">MALE</option>
+                                    <option value="female">FEMALE</option>
+                                    <option value="other">OTHER</option>
+                                </select>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label class="form-label text-uppercase fw-bold small">DATE OF BIRTH</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label class="form-label text-uppercase fw-bold small">ADDRESS</label>
+                                <textarea class="form-control" rows="3" required></textarea>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label class="form-label text-uppercase fw-bold small">CITY</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label class="form-label text-uppercase fw-bold small">PIN CODE</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label class="form-label text-uppercase fw-bold small">Email *</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label class="form-label text-uppercase fw-bold small">CONTACT NUMBER</label>
+                                <input type="tel" class="form-control" required>
+                            </div>
+                            <div class="col-12 mb-4">
+                                <label class="form-label text-uppercase fw-bold small">PATIENT HISTORY</label>
+                                <textarea class="form-control" rows="4"></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-submit-appointment">Submit</button>
+                            </div>
+                        </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Appointment Section -->
+
+    <!-- Footer Section -->
+    <footer class="footer-area">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="footer-text m-0">The Biswas Sugar & Thyroid Clinic | Powered by HTML5.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer Section -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
