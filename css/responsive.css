@@ -377,15 +377,15 @@
     left: 0;
     width: 100%;
     z-index: 999;
-
+    padding: 10px 15px;
     background: #ffffff;
   }
 
   .navbar-wrapper {
-    padding: 15px;
-    border-radius: 15px;
+    padding: 10px;
+    border-radius: 10px;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 10px;
   }
 
   .logo-section {
@@ -535,5 +535,58 @@
   }
   .about-intro-img {
     height: 300px;
+  }
+}
+
+@media (max-width: 320px) {
+  .header-area {
+    padding: 8px 10px;
+  }
+
+  .navbar-wrapper {
+    padding: 8px;
+    gap: 8px;
+  }
+
+  .logo-section {
+    gap: 8px;
+  }
+
+  .logo-image img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .logo-content h2 {
+    font-size: 14px;
+  }
+
+  .logo-content p {
+    font-size: 10px;
+    line-height: 14px;
+  }
+
+  .rejuvenate-title {
+    font-size: 20px;
+  }
+
+  .diabetes-text {
+    font-size: 32px;
+  }
+
+  .offer-bg-text {
+    font-size: 32px;
+  }
+
+  .huge-line {
+    font-size: 32px;
+  }
+
+  .gallery-bg-text {
+    font-size: 24px;
+  }
+
+  .about-intro-title {
+    font-size: 20px;
   }
 }

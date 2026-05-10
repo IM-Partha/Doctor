@@ -29,12 +29,3 @@ if (scrollLeftBtn && scrollRightBtn && galleryScroller) {
     });
 }
 
-// Navbar Shrink on Scroll Logic
-const headerArea = document.querySelector('.header-area');
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-        headerArea.classList.add('scrolled');
-    } else {
-        headerArea.classList.remove('scrolled');
-    }
-});
