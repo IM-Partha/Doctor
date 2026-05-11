@@ -29,3 +29,12 @@ if (scrollLeftBtn && scrollRightBtn && galleryScroller) {
     });
 }
 
+// Preloader Logic
+window.addEventListener('load', () => {
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+        setTimeout(() => {
+            preloader.classList.add('preloader-hidden');
+        }, 1000); // 1 second loading
+    }
+});
